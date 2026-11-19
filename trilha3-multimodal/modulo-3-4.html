@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M4 — Nano Banana 2 no n8n · Workflows Multimodais</title><meta name="description" content="Workflow pronto para importar no n8n.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Course","name":"M4 — Nano Banana 2 no n8n · Workflows Multimodais","description":"Workflow pronto para importar no n8n.","inLanguage":"pt-BR"}</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={darkMode:'class',theme:{extend:{colors:{dark:{900:'#111111',800:'#1a1a1a',700:'#242424',600:'#333333',400:'#888888',300:'#bbbbbb',200:'#dddddd'},primary:'#FACC15'}}}}</script>
+<style>body{font-family:ui-sans-serif,system-ui,sans-serif}
+.light-mode { background:#f8fafc; color:#334155; }
+.light-mode .bg-dark-900{background:#f1f5f9}.light-mode .bg-dark-800{background:#ffffff}
+.light-mode .bg-dark-700{background:#e2e8f0}.light-mode .border-dark-700,.light-mode .border-dark-600,.light-mode .border-dark-800{border-color:#cbd5e1}
+.light-mode .text-white{color:#0f172a}.light-mode .text-dark-300,.light-mode .text-dark-200{color:#334155}
+.light-mode .text-dark-400{color:#64748b}</style>
+<script>if(localStorage.getItem('tema')==='light')document.documentElement.classList.add('light-mode');</script>
+</head>
+<body class="bg-dark-900 text-dark-200 min-h-screen flex flex-col">
+<nav class="sticky top-0 z-40 backdrop-blur bg-dark-900/90 border-b border-dark-700">
+<div class="max-w-5xl mx-auto px-4 h-14 flex items-center gap-4">
+<a href="../index.html" class="font-black text-white tracking-tight">⚡ AGENTES<span class="text-primary">N8N</span></a>
+<div class="hidden lg:flex items-center gap-2 overflow-x-auto ml-auto"><a href="../trilha1-fundamentos/index.html" class="text-xs px-3 py-1.5 rounded-full border border-dark-600 hover:border-emerald-400 transition whitespace-nowrap">📧 Agentes &amp; Fundamentos</a>
+<a href="../trilha2-modelos/index.html" class="text-xs px-3 py-1.5 rounded-full border border-dark-600 hover:border-blue-400 transition whitespace-nowrap">🧠 Modelos &amp; APIs</a>
+<a href="../trilha3-multimodal/index.html" class="text-xs px-3 py-1.5 rounded-full border border-dark-600 hover:border-purple-400 transition whitespace-nowrap">🎨 Workflows Multimodais</a></div>
+<button id="toggleTema" class="ml-4 text-lg" title="Alternar tema">🌗</button>
+</div></nav>
+<main class="flex-1 max-w-5xl w-full mx-auto px-4 py-8">
+
+<div class="flex items-center gap-2 text-xs text-dark-400 mb-4 flex-wrap"><a href="../index.html" class="hover:text-primary">Início</a><span>/</span><a href="index.html" class="hover:text-primary">Workflows Multimodais</a><span>/</span><span class="text-dark-300">Módulo 4.4</span></div>
+<header class="bg-gradient-to-b from-purple-500/20 to-transparent border border-purple-500/30 rounded-2xl p-6 mb-8">
+<p class="text-xs text-purple-400 font-bold mb-1">Workflows Multimodais · Módulo 4/4</p>
+<h1 class="text-2xl md:text-3xl font-black text-white mb-2">Nano Banana 2 no n8n</h1>
+<p class="text-dark-300 text-sm">Workflow pronto para importar no n8n.</p>
+</header>
+<article class="prose-invert max-w-none"><ul class="list-disc pl-6 space-y-1.5 mb-4 text-dark-300"><li><strong>Seção:</strong> n8n</li><li><strong>Link da aula:</strong> https://www.skool.com/aiworkshop-lite/classroom/5b3aa9e5?md=436b9d3e8c434ecb8e787be9b6bc4334</li><li><strong>Vídeo (NÃO baixado):</strong> https://www.youtube.com/watch?v=u8ojVBkKdEE</li><li><strong>Duração do vídeo:</strong> 20min37s</li></ul>
+<h3 class="text-lg font-bold text-white mt-7 mb-3 flex items-center gap-2"><span class="w-1 h-5 bg-primary rounded-full inline-block"></span>Descrição</h3><p class="mb-4 text-dark-300 leading-relaxed">_(sem descrição)_</p><h3 class="text-lg font-bold text-white mt-7 mb-3 flex items-center gap-2"><span class="w-1 h-5 bg-primary rounded-full inline-block"></span>Recursos baixados</h3><ul class="list-disc pl-6 space-y-1.5 mb-4 text-dark-300"><li><code class="px-1 py-0.5 rounded bg-dark-700 text-primary">49-nanobanana-2-n8n.json</code> — My workflow 47.json (ok (3829 bytes))</li></ul>
+<h4 class="text-base font-bold text-white mt-5 mb-2">Texto de <code class="px-1 py-0.5 rounded bg-dark-700 text-primary">49-nanobanana-2-n8n.json</code></h4><div class="relative group"><button onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText);this.textContent='Copiado!';setTimeout(()=>this.textContent='Copiar',1500)" class="absolute right-2 top-2 z-10 text-xs px-2 py-1 rounded bg-dark-700 border border-dark-600 text-dark-200 opacity-0 group-hover:opacity-100 transition">Copiar</button><pre class="bg-dark-800 border border-dark-700 rounded-xl p-4 overflow-x-auto text-sm leading-relaxed mb-4"><code>{
+  &quot;name&quot;: &quot;My workflow 47&quot;,
+  &quot;nodes&quot;: [
+    {
+      &quot;parameters&quot;: {
+        &quot;resource&quot;: &quot;image&quot;,
+        &quot;modelId&quot;: {
+          &quot;__rl&quot;: true,
+          &quot;value&quot;: &quot;models/gemini-3-pro-image-preview&quot;,
+          &quot;mode&quot;: &quot;id&quot;
+        },
+        &quot;prompt&quot;: &quot;={{ $json.chatInput }}&quot;,
+        &quot;options&quot;: {}
+      },
+      &quot;type&quot;: &quot;@n8n/n8n-nodes-langchain.googleGemini&quot;,
+      &quot;typeVersion&quot;: 1,
+      &quot;position&quot;: [
+        -16,
+        -144
+      ],
+      &quot;id&quot;: &quot;3b6445e1-6835-421b-952d-5bb7b3627a91&quot;,
+      &quot;name&quot;: &quot;Generate an image&quot;,
+      &quot;credentials&quot;: {
+        &quot;googlePalmApi&quot;: {
+          &quot;id&quot;: &quot;4OXmIPTiclMMRODV&quot;,
+          &quot;name&quot;: &quot;Google Gemini(PaLM)&quot;
+        }
+      }
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;options&quot;: {}
+      },
+      &quot;type&quot;: &quot;@n8n/n8n-nodes-langchain.chatTrigger&quot;,
+      &quot;typeVersion&quot;: 1.3,
+      &quot;position&quot;: [
+        -224,
+        -144
+      ],
+      &quot;id&quot;: &quot;fc9663d8-3f71-4aa3-b780-b5b37c626b11&quot;,
+      &quot;name&quot;: &quot;When chat message received&quot;,
+      &quot;webhookId&quot;: &quot;f2548319-6860-4d4f-8372-73baee090af3&quot;
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;formTitle&quot;: &quot;Edit Image&quot;,
+        &quot;formDescription&quot;: &quot;Edit Image with NanoBanana&quot;,
+        &quot;formFields&quot;: {
+          &quot;values&quot;: [
+            {
+              &quot;fieldLabel&quot;: &quot;Edit Description&quot;
+            },
+            {
+              &quot;fieldLabel&quot;: &quot;Image&quot;,
+              &quot;fieldType&quot;: &quot;file&quot;
+            }
+          ]
+        },
+        &quot;options&quot;: {}
+      },
+      &quot;type&quot;: &quot;n8n-nodes-base.formTrigger&quot;,
+      &quot;typeVersion&quot;: 2.3,
+      &quot;position&quot;: [
+        -224,
+        176
+      ],
+      &quot;id&quot;: &quot;03629df9-52c9-4d7d-9e33-b19bace585f4&quot;,
+      &quot;name&quot;: &quot;On form submission&quot;,
+      &quot;webhookId&quot;: &quot;b50a941b-f98c-41cd-9609-6385e121e583&quot;
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;content&quot;: &quot;# Create New Image&quot;,
+        &quot;height&quot;: 272,
+        &quot;width&quot;: 528,
+        &quot;color&quot;: 5
+      },
+      &quot;type&quot;: &quot;n8n-nodes-base.stickyNote&quot;,
+      &quot;position&quot;: [
+        -304,
+        -256
+      ],
+      &quot;typeVersion&quot;: 1,
+      &quot;id&quot;: &quot;4b2425f4-6077-4a13-9a4e-ff00e6b0435e&quot;,
+      &quot;name&quot;: &quot;Sticky Note&quot;
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;content&quot;: &quot;# Edit an Image&quot;,
+        &quot;height&quot;: 272,
+        &quot;width&quot;: 528,
+        &quot;color&quot;: 6
+      },
+      &quot;type&quot;: &quot;n8n-nodes-base.stickyNote&quot;,
+      &quot;position&quot;: [
+        -304,
+        64
+      ],
+      &quot;typeVersion&quot;: 1,
+      &quot;id&quot;: &quot;6b9efda6-6c11-4e83-a279-98fda564f94a&quot;,
+      &quot;name&quot;: &quot;Sticky Note1&quot;
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;resource&quot;: &quot;image&quot;,
+        &quot;operation&quot;: &quot;edit&quot;,
+        &quot;prompt&quot;: &quot;={{ $json['Edit Description'] }}&quot;,
+        &quot;images&quot;: {
+          &quot;values&quot;: [
+            {
+              &quot;binaryPropertyName&quot;: &quot;Image&quot;
+            }
+          ]
+        },
+        &quot;options&quot;: {}
+      },
+      &quot;type&quot;: &quot;@n8n/n8n-nodes-langchain.googleGemini&quot;,
+      &quot;typeVersion&quot;: 1,
+      &quot;position&quot;: [
+        0,
+        176
+      ],
+      &quot;id&quot;: &quot;f263c9e3-0e20-49a1-a858-9c0b9e1e17b9&quot;,
+      &quot;name&quot;: &quot;Edit an image&quot;,
+      &quot;credentials&quot;: {
+        &quot;googlePalmApi&quot;: {
+          &quot;id&quot;: &quot;4OXmIPTiclMMRODV&quot;,
+          &quot;name&quot;: &quot;Google Gemini(PaLM)&quot;
+        }
+      }
+    }
+  ],
+  &quot;pinData&quot;: {},
+  &quot;connections&quot;: {
+    &quot;When chat message received&quot;: {
+      &quot;main&quot;: [
+        [
+          {
+            &quot;node&quot;: &quot;Generate an image&quot;,
+            &quot;type&quot;: &quot;main&quot;,
+            &quot;index&quot;: 0
+          }
+        ]
+      ]
+    },
+    &quot;On form submission&quot;: {
+      &quot;main&quot;: [
+        [
+          {
+            &quot;node&quot;: &quot;Edit an image&quot;,
+            &quot;type&quot;: &quot;main&quot;,
+            &quot;index&quot;: 0
+          }
+        ]
+      ]
+    }
+  },
+  &quot;active&quot;: false,
+  &quot;settings&quot;: {
+    &quot;executionOrder&quot;: &quot;v1&quot;
+  },
+  &quot;versionId&quot;: &quot;c7878548-94b5-40e1-8cbd-9fdd0b0c3977&quot;,
+  &quot;meta&quot;: {
+    &quot;templateCredsSetupCompleted&quot;: true,
+    &quot;instanceId&quot;: &quot;5f99b345c3a4501a22438ba5962ff6685e5e97ee4bd0a17cc04a19ed072b5c2a&quot;
+  },
+  &quot;id&quot;: &quot;ZuT4yDWyTn1ElHkH&quot;,
+  &quot;tags&quot;: []
+}</code></pre></div></article>
+<div class="flex items-center justify-between mt-10 pt-6 border-t border-dark-700"><a href="modulo-3-3.html" class="text-left px-4 py-3 rounded-xl bg-dark-800 border border-dark-700 hover:border-purple-400 transition"><div class="text-xs text-dark-400">← Anterior</div><div class="text-sm text-white font-semibold truncate max-w-[180px]">Nano Banana grátis no n8n</div></a><a href="../index.html" class="text-right px-4 py-3 rounded-xl bg-dark-800 border border-dark-700 hover:border-purple-400 transition"><div class="text-xs text-dark-400">Trilha concluída ✓</div><div class="text-sm text-white font-semibold">Voltar à trilha</div></a></div>
+</main>
+<footer class="border-t border-dark-700 mt-16 py-8 text-center text-sm text-dark-400">
+<p>Material de estudo traduzido para fins educacionais.</p>
+<p class="mt-2"><a href="https://inema.club" class="text-primary hover:underline">INEMA.CLUB</a></p>
+</footer>
+<script>
+document.getElementById('toggleTema').addEventListener('click',()=>{
+const el=document.documentElement;el.classList.toggle('light-mode');
+localStorage.setItem('tema',el.classList.contains('light-mode')?'light':'dark');});
+</script>
+</body></html>

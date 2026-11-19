@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M1 — Agente de rotulação no Gmail · Agentes &amp; Fundamentos</title><meta name="description" content="Workflow pronto para importar no n8n.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Course","name":"M1 — Agente de rotulação no Gmail · Agentes & Fundamentos","description":"Workflow pronto para importar no n8n.","inLanguage":"pt-BR"}</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={darkMode:'class',theme:{extend:{colors:{dark:{900:'#111111',800:'#1a1a1a',700:'#242424',600:'#333333',400:'#888888',300:'#bbbbbb',200:'#dddddd'},primary:'#FACC15'}}}}</script>
+<style>body{font-family:ui-sans-serif,system-ui,sans-serif}
+.light-mode { background:#f8fafc; color:#334155; }
+.light-mode .bg-dark-900{background:#f1f5f9}.light-mode .bg-dark-800{background:#ffffff}
+.light-mode .bg-dark-700{background:#e2e8f0}.light-mode .border-dark-700,.light-mode .border-dark-600,.light-mode .border-dark-800{border-color:#cbd5e1}
+.light-mode .text-white{color:#0f172a}.light-mode .text-dark-300,.light-mode .text-dark-200{color:#334155}
+.light-mode .text-dark-400{color:#64748b}</style>
+<script>if(localStorage.getItem('tema')==='light')document.documentElement.classList.add('light-mode');</script>
+</head>
+<body class="bg-dark-900 text-dark-200 min-h-screen flex flex-col">
+<nav class="sticky top-0 z-40 backdrop-blur bg-dark-900/90 border-b border-dark-700">
+<div class="max-w-5xl mx-auto px-4 h-14 flex items-center gap-4">
+<a href="../index.html" class="font-black text-white tracking-tight">⚡ AGENTES<span class="text-primary">N8N</span></a>
+<div class="hidden lg:flex items-center gap-2 overflow-x-auto ml-auto"><a href="../trilha1-fundamentos/index.html" class="text-xs px-3 py-1.5 rounded-full border border-dark-600 hover:border-emerald-400 transition whitespace-nowrap">📧 Agentes &amp; Fundamentos</a>
+<a href="../trilha2-modelos/index.html" class="text-xs px-3 py-1.5 rounded-full border border-dark-600 hover:border-blue-400 transition whitespace-nowrap">🧠 Modelos &amp; APIs</a>
+<a href="../trilha3-multimodal/index.html" class="text-xs px-3 py-1.5 rounded-full border border-dark-600 hover:border-purple-400 transition whitespace-nowrap">🎨 Workflows Multimodais</a></div>
+<button id="toggleTema" class="ml-4 text-lg" title="Alternar tema">🌗</button>
+</div></nav>
+<main class="flex-1 max-w-5xl w-full mx-auto px-4 py-8">
+
+<div class="flex items-center gap-2 text-xs text-dark-400 mb-4 flex-wrap"><a href="../index.html" class="hover:text-primary">Início</a><span>/</span><a href="index.html" class="hover:text-primary">Agentes &amp; Fundamentos</a><span>/</span><span class="text-dark-300">Módulo 1.1</span></div>
+<header class="bg-gradient-to-b from-emerald-500/20 to-transparent border border-emerald-500/30 rounded-2xl p-6 mb-8">
+<p class="text-xs text-emerald-400 font-bold mb-1">Agentes &amp; Fundamentos · Módulo 1/6</p>
+<h1 class="text-2xl md:text-3xl font-black text-white mb-2">Agente de rotulação no Gmail</h1>
+<p class="text-dark-300 text-sm">Workflow pronto para importar no n8n.</p>
+</header>
+<article class="prose-invert max-w-none"><ul class="list-disc pl-6 space-y-1.5 mb-4 text-dark-300"><li><strong>Seção:</strong> n8n</li><li><strong>Link da aula:</strong> https://www.skool.com/aiworkshop-lite/classroom/5b3aa9e5?md=36eb6b331f2144d9afece9a8cd18f27c</li><li><strong>Vídeo (NÃO baixado):</strong> https://www.youtube.com/watch?v=XyVSq8d4hxE&amp;t=61s</li><li><strong>Duração do vídeo:</strong> 27min35s</li></ul>
+<h3 class="text-lg font-bold text-white mt-7 mb-3 flex items-center gap-2"><span class="w-1 h-5 bg-primary rounded-full inline-block"></span>Descrição</h3><p class="mb-4 text-dark-300 leading-relaxed">_(sem descrição)_</p><h3 class="text-lg font-bold text-white mt-7 mb-3 flex items-center gap-2"><span class="w-1 h-5 bg-primary rounded-full inline-block"></span>Recursos baixados</h3><ul class="list-disc pl-6 space-y-1.5 mb-4 text-dark-300"><li><code class="px-1 py-0.5 rounded bg-dark-700 text-primary">29-gmail-labeling-ai-agent.json</code> — gmail_labeling_agent (2).json (ok (6735 bytes))</li></ul>
+<h4 class="text-base font-bold text-white mt-5 mb-2">Texto de <code class="px-1 py-0.5 rounded bg-dark-700 text-primary">29-gmail-labeling-ai-agent.json</code></h4><div class="relative group"><button onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText);this.textContent='Copiado!';setTimeout(()=>this.textContent='Copiar',1500)" class="absolute right-2 top-2 z-10 text-xs px-2 py-1 rounded bg-dark-700 border border-dark-600 text-dark-200 opacity-0 group-hover:opacity-100 transition">Copiar</button><pre class="bg-dark-800 border border-dark-700 rounded-xl p-4 overflow-x-auto text-sm leading-relaxed mb-4"><code>{
+  &quot;name&quot;: &quot;Text Classifier&quot;,
+  &quot;nodes&quot;: [
+    {
+      &quot;parameters&quot;: {
+        &quot;pollTimes&quot;: {
+          &quot;item&quot;: [
+            {
+              &quot;mode&quot;: &quot;everyMinute&quot;
+            }
+          ]
+        },
+        &quot;simple&quot;: false,
+        &quot;filters&quot;: {},
+        &quot;options&quot;: {}
+      },
+      &quot;id&quot;: &quot;119acc09-1bb2-4d97-b005-46951d8cfe6f&quot;,
+      &quot;name&quot;: &quot;Gmail Trigger&quot;,
+      &quot;type&quot;: &quot;n8n-nodes-base.gmailTrigger&quot;,
+      &quot;typeVersion&quot;: 1.1,
+      &quot;position&quot;: [
+        -420,
+        420
+      ],
+      &quot;credentials&quot;: {
+        &quot;gmailOAuth2&quot;: {
+          &quot;id&quot;: &quot;TFQDvjUrgdE1DdVx&quot;,
+          &quot;name&quot;: &quot;Gmail account 2&quot;
+        }
+      }
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;model&quot;: &quot;gpt-4o-mini&quot;,
+        &quot;options&quot;: {
+          &quot;temperature&quot;: 0.5
+        }
+      },
+      &quot;id&quot;: &quot;941d0df0-7141-4b8a-9eff-ee96f130f071&quot;,
+      &quot;name&quot;: &quot;OpenAI Chat Model&quot;,
+      &quot;type&quot;: &quot;@n8n/n8n-nodes-langchain.lmChatOpenAi&quot;,
+      &quot;typeVersion&quot;: 1,
+      &quot;position&quot;: [
+        -120,
+        660
+      ],
+      &quot;credentials&quot;: {
+        &quot;openAiApi&quot;: {
+          &quot;id&quot;: &quot;y0AJhOYgMZwDjwTx&quot;,
+          &quot;name&quot;: &quot;OpenAi account&quot;
+        }
+      }
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;operation&quot;: &quot;addLabels&quot;,
+        &quot;messageId&quot;: &quot;={{ $json.id }}&quot;,
+        &quot;labelIds&quot;: [
+          &quot;Label_1231009985717414765&quot;
+        ]
+      },
+      &quot;id&quot;: &quot;4d81d84a-626d-4e9a-929f-ab6877060244&quot;,
+      &quot;name&quot;: &quot;Sponsorship&quot;,
+      &quot;type&quot;: &quot;n8n-nodes-base.gmail&quot;,
+      &quot;typeVersion&quot;: 2.1,
+      &quot;position&quot;: [
+        200,
+        200
+      ],
+      &quot;credentials&quot;: {
+        &quot;gmailOAuth2&quot;: {
+          &quot;id&quot;: &quot;TFQDvjUrgdE1DdVx&quot;,
+          &quot;name&quot;: &quot;Gmail account 2&quot;
+        }
+      }
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;operation&quot;: &quot;addLabels&quot;,
+        &quot;messageId&quot;: &quot;={{ $json.id }}&quot;,
+        &quot;labelIds&quot;: [
+          &quot;Label_949591375209409702&quot;
+        ]
+      },
+      &quot;id&quot;: &quot;83928f21-81dd-4f93-b956-d3a0c282f28a&quot;,
+      &quot;name&quot;: &quot;Collaboration&quot;,
+      &quot;type&quot;: &quot;n8n-nodes-base.gmail&quot;,
+      &quot;typeVersion&quot;: 2.1,
+      &quot;position&quot;: [
+        200,
+        360
+      ],
+      &quot;credentials&quot;: {
+        &quot;gmailOAuth2&quot;: {
+          &quot;id&quot;: &quot;TFQDvjUrgdE1DdVx&quot;,
+          &quot;name&quot;: &quot;Gmail account 2&quot;
+        }
+      }
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;operation&quot;: &quot;addLabels&quot;,
+        &quot;messageId&quot;: &quot;={{ $json.id }}&quot;,
+        &quot;labelIds&quot;: [
+          &quot;Label_5151985549055901582&quot;
+        ]
+      },
+      &quot;id&quot;: &quot;e86d768d-f15b-452c-8ce6-e0e58027f08b&quot;,
+      &quot;name&quot;: &quot;Business Inquiries&quot;,
+      &quot;type&quot;: &quot;n8n-nodes-base.gmail&quot;,
+      &quot;typeVersion&quot;: 2.1,
+      &quot;position&quot;: [
+        200,
+        520
+      ],
+      &quot;credentials&quot;: {
+        &quot;gmailOAuth2&quot;: {
+          &quot;id&quot;: &quot;TFQDvjUrgdE1DdVx&quot;,
+          &quot;name&quot;: &quot;Gmail account 2&quot;
+        }
+      }
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;operation&quot;: &quot;addLabels&quot;,
+        &quot;messageId&quot;: &quot;={{ $json.id }}&quot;,
+        &quot;labelIds&quot;: [
+          &quot;Label_4360410175462073891&quot;
+        ]
+      },
+      &quot;id&quot;: &quot;752f51ad-2e47-4d26-8e22-5d390d0d4740&quot;,
+      &quot;name&quot;: &quot;Others&quot;,
+      &quot;type&quot;: &quot;n8n-nodes-base.gmail&quot;,
+      &quot;typeVersion&quot;: 2.1,
+      &quot;position&quot;: [
+        200,
+        680
+      ],
+      &quot;credentials&quot;: {
+        &quot;gmailOAuth2&quot;: {
+          &quot;id&quot;: &quot;TFQDvjUrgdE1DdVx&quot;,
+          &quot;name&quot;: &quot;Gmail account 2&quot;
+        }
+      }
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;content&quot;: &quot;## I'm your personal email AI Labeling Agent :)\n\n### I will organize your inbox by labeling all incoming emails into predefined labels to save you time. &quot;,
+        &quot;height&quot;: 223.59369296517087,
+        &quot;width&quot;: 407.40000000000003,
+        &quot;color&quot;: 5
+      },
+      &quot;id&quot;: &quot;e6a75d3d-8755-46a1-8385-d4a5b87438e0&quot;,
+      &quot;name&quot;: &quot;Sticky Note&quot;,
+      &quot;type&quot;: &quot;n8n-nodes-base.stickyNote&quot;,
+      &quot;typeVersion&quot;: 1,
+      &quot;position&quot;: [
+        -340,
+        100
+      ]
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;inputText&quot;: &quot;={{ $json.text }}&quot;,
+        &quot;categories&quot;: {
+          &quot;categories&quot;: [
+            {
+              &quot;category&quot;: &quot;Sponsorship&quot;,
+              &quot;description&quot;: &quot;Emails that offer or inquire about sponsorship deals for the YouTube channel, including potential sponsors wanting to advertise or collaborate on content.&quot;
+            },
+            {
+              &quot;category&quot;: &quot;Collaboration&quot;,
+              &quot;description&quot;: &quot;Emails from AI companies or related businesses that are interested in collaborating on projects, tutorials, or content creation for the channel.&quot;
+            },
+            {
+              &quot;category&quot;: &quot;Business Inquiries&quot;,
+              &quot;description&quot;: &quot;Emails that pertain to general business-related topics not specifically related to sponsorship or collaboration, such as inquiries about the channel, requests for information, or other miscellaneous business communications.&quot;
+            },
+            {
+              &quot;category&quot;: &quot;Others&quot;,
+              &quot;description&quot;: &quot;All others emails that do not match the description of previous labels. &quot;
+            }
+          ]
+        },
+        &quot;options&quot;: {
+          &quot;systemPromptTemplate&quot;: &quot;Please classify the text provided by the user into one of the following categories: {categories}, and use the provided formatting instructions below. Don't explain, and only output the json.&quot;
+        }
+      },
+      &quot;id&quot;: &quot;74910f04-5281-45f0-9b60-6e2348687b9d&quot;,
+      &quot;name&quot;: &quot;Labeling AI Agent&quot;,
+      &quot;type&quot;: &quot;@n8n/n8n-nodes-langchain.textClassifier&quot;,
+      &quot;typeVersion&quot;: 1,
+      &quot;position&quot;: [
+        -240,
+        420
+      ]
+    }
+  ],
+  &quot;pinData&quot;: {},
+  &quot;connections&quot;: {
+    &quot;Gmail Trigger&quot;: {
+      &quot;main&quot;: [
+        [
+          {
+            &quot;node&quot;: &quot;Labeling AI Agent&quot;,
+            &quot;type&quot;: &quot;main&quot;,
+            &quot;index&quot;: 0
+          }
+        ]
+      ]
+    },
+    &quot;OpenAI Chat Model&quot;: {
+      &quot;ai_languageModel&quot;: [
+        [
+          {
+            &quot;node&quot;: &quot;Labeling AI Agent&quot;,
+            &quot;type&quot;: &quot;ai_languageModel&quot;,
+            &quot;index&quot;: 0
+          }
+        ]
+      ]
+    },
+    &quot;Labeling AI Agent&quot;: {
+      &quot;main&quot;: [
+        [
+          {
+            &quot;node&quot;: &quot;Sponsorship&quot;,
+            &quot;type&quot;: &quot;main&quot;,
+            &quot;index&quot;: 0
+          }
+        ],
+        [
+          {
+            &quot;node&quot;: &quot;Collaboration&quot;,
+            &quot;type&quot;: &quot;main&quot;,
+            &quot;index&quot;: 0
+          }
+        ],
+        [
+          {
+            &quot;node&quot;: &quot;Business Inquiries&quot;,
+            &quot;type&quot;: &quot;main&quot;,
+            &quot;index&quot;: 0
+          }
+        ],
+        [
+          {
+            &quot;node&quot;: &quot;Others&quot;,
+            &quot;type&quot;: &quot;main&quot;,
+            &quot;index&quot;: 0
+          }
+        ]
+      ]
+    }
+  },
+  &quot;active&quot;: false,
+  &quot;settings&quot;: {
+    &quot;executionOrder&quot;: &quot;v1&quot;
+  },
+  &quot;versionId&quot;: &quot;353e04ab-4e22-4f4e-a0f7-b0d268e21111&quot;,
+  &quot;meta&quot;: {
+    &quot;templateCredsSetupCompleted&quot;: true,
+    &quot;instanceId&quot;: &quot;ae56acec072bc16273543d89bb011ed9ab6cf3dacd823d15e41231870330f72a&quot;
+  },
+  &quot;id&quot;: &quot;MQ9L9DKAABcpZCNb&quot;,
+  &quot;tags&quot;: []
+}</code></pre></div></article>
+<div class="flex items-center justify-between mt-10 pt-6 border-t border-dark-700"><span></span><a href="modulo-1-2.html" class="text-right px-4 py-3 rounded-xl bg-dark-800 border border-dark-700 hover:border-emerald-400 transition"><div class="text-xs text-dark-400">Próximo →</div><div class="text-sm text-white font-semibold truncate max-w-[180px]">Agente de pesquisa com SerpAPI</div></a></div>
+</main>
+<footer class="border-t border-dark-700 mt-16 py-8 text-center text-sm text-dark-400">
+<p>Material de estudo traduzido para fins educacionais.</p>
+<p class="mt-2"><a href="https://inema.club" class="text-primary hover:underline">INEMA.CLUB</a></p>
+</footer>
+<script>
+document.getElementById('toggleTema').addEventListener('click',()=>{
+const el=document.documentElement;el.classList.toggle('light-mode');
+localStorage.setItem('tema',el.classList.contains('light-mode')?'light':'dark');});
+</script>
+</body></html>

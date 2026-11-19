@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M3 — Agente com outro workflow n8n como ferramenta · Agentes &amp; Fundamentos</title><meta name="description" content="Workflow pronto para importar no n8n.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Course","name":"M3 — Agente com outro workflow n8n como ferramenta · Agentes & Fundamentos","description":"Workflow pronto para importar no n8n.","inLanguage":"pt-BR"}</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={darkMode:'class',theme:{extend:{colors:{dark:{900:'#111111',800:'#1a1a1a',700:'#242424',600:'#333333',400:'#888888',300:'#bbbbbb',200:'#dddddd'},primary:'#FACC15'}}}}</script>
+<style>body{font-family:ui-sans-serif,system-ui,sans-serif}
+.light-mode { background:#f8fafc; color:#334155; }
+.light-mode .bg-dark-900{background:#f1f5f9}.light-mode .bg-dark-800{background:#ffffff}
+.light-mode .bg-dark-700{background:#e2e8f0}.light-mode .border-dark-700,.light-mode .border-dark-600,.light-mode .border-dark-800{border-color:#cbd5e1}
+.light-mode .text-white{color:#0f172a}.light-mode .text-dark-300,.light-mode .text-dark-200{color:#334155}
+.light-mode .text-dark-400{color:#64748b}</style>
+<script>if(localStorage.getItem('tema')==='light')document.documentElement.classList.add('light-mode');</script>
+</head>
+<body class="bg-dark-900 text-dark-200 min-h-screen flex flex-col">
+<nav class="sticky top-0 z-40 backdrop-blur bg-dark-900/90 border-b border-dark-700">
+<div class="max-w-5xl mx-auto px-4 h-14 flex items-center gap-4">
+<a href="../index.html" class="font-black text-white tracking-tight">⚡ AGENTES<span class="text-primary">N8N</span></a>
+<div class="hidden lg:flex items-center gap-2 overflow-x-auto ml-auto"><a href="../trilha1-fundamentos/index.html" class="text-xs px-3 py-1.5 rounded-full border border-dark-600 hover:border-emerald-400 transition whitespace-nowrap">📧 Agentes &amp; Fundamentos</a>
+<a href="../trilha2-modelos/index.html" class="text-xs px-3 py-1.5 rounded-full border border-dark-600 hover:border-blue-400 transition whitespace-nowrap">🧠 Modelos &amp; APIs</a>
+<a href="../trilha3-multimodal/index.html" class="text-xs px-3 py-1.5 rounded-full border border-dark-600 hover:border-purple-400 transition whitespace-nowrap">🎨 Workflows Multimodais</a></div>
+<button id="toggleTema" class="ml-4 text-lg" title="Alternar tema">🌗</button>
+</div></nav>
+<main class="flex-1 max-w-5xl w-full mx-auto px-4 py-8">
+
+<div class="flex items-center gap-2 text-xs text-dark-400 mb-4 flex-wrap"><a href="../index.html" class="hover:text-primary">Início</a><span>/</span><a href="index.html" class="hover:text-primary">Agentes &amp; Fundamentos</a><span>/</span><span class="text-dark-300">Módulo 3.3</span></div>
+<header class="bg-gradient-to-b from-emerald-500/20 to-transparent border border-emerald-500/30 rounded-2xl p-6 mb-8">
+<p class="text-xs text-emerald-400 font-bold mb-1">Agentes &amp; Fundamentos · Módulo 3/6</p>
+<h1 class="text-2xl md:text-3xl font-black text-white mb-2">Agente com outro workflow n8n como ferramenta</h1>
+<p class="text-dark-300 text-sm">Workflow pronto para importar no n8n.</p>
+</header>
+<article class="prose-invert max-w-none"><ul class="list-disc pl-6 space-y-1.5 mb-4 text-dark-300"><li><strong>Seção:</strong> n8n</li><li><strong>Link da aula:</strong> https://www.skool.com/aiworkshop-lite/classroom/5b3aa9e5?md=c08350729cc64f8fa698e953cbcc557c</li><li><strong>Vídeo (NÃO baixado):</strong> https://youtu.be/PEgs57oqu0g</li><li><strong>Duração do vídeo:</strong> 25min00s</li></ul>
+<h3 class="text-lg font-bold text-white mt-7 mb-3 flex items-center gap-2"><span class="w-1 h-5 bg-primary rounded-full inline-block"></span>Descrição</h3><p class="mb-4 text-dark-300 leading-relaxed">_(sem descrição)_</p><h3 class="text-lg font-bold text-white mt-7 mb-3 flex items-center gap-2"><span class="w-1 h-5 bg-primary rounded-full inline-block"></span>Recursos baixados</h3><ul class="list-disc pl-6 space-y-1.5 mb-4 text-dark-300"><li><code class="px-1 py-0.5 rounded bg-dark-700 text-primary">32-ai-agent-with-a-separate-n8n-workflow-as-a-tool-1.json</code> — Weather_data_AI_Agent (1).json (ok (3352 bytes))</li><li><code class="px-1 py-0.5 rounded bg-dark-700 text-primary">32-ai-agent-with-a-separate-n8n-workflow-as-a-tool-2.json</code> — Weather_Data_Workflow-2 (1).json (ok (3938 bytes))</li></ul>
+<h4 class="text-base font-bold text-white mt-5 mb-2">Texto de <code class="px-1 py-0.5 rounded bg-dark-700 text-primary">32-ai-agent-with-a-separate-n8n-workflow-as-a-tool-1.json</code></h4><div class="relative group"><button onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText);this.textContent='Copiado!';setTimeout(()=>this.textContent='Copiar',1500)" class="absolute right-2 top-2 z-10 text-xs px-2 py-1 rounded bg-dark-700 border border-dark-600 text-dark-200 opacity-0 group-hover:opacity-100 transition">Copiar</button><pre class="bg-dark-800 border border-dark-700 rounded-xl p-4 overflow-x-auto text-sm leading-relaxed mb-4"><code>{
+  &quot;name&quot;: &quot;First Sample&quot;,
+  &quot;nodes&quot;: [
+    {
+      &quot;parameters&quot;: {
+        &quot;model&quot;: &quot;gpt-4&quot;,
+        &quot;options&quot;: {}
+      },
+      &quot;id&quot;: &quot;f969167b-fa0d-41c0-a8ce-d34f3f1b34a9&quot;,
+      &quot;name&quot;: &quot;OpenAI Chat Model&quot;,
+      &quot;type&quot;: &quot;@n8n/n8n-nodes-langchain.lmChatOpenAi&quot;,
+      &quot;typeVersion&quot;: 1,
+      &quot;position&quot;: [
+        460,
+        840
+      ],
+      &quot;credentials&quot;: {
+        &quot;openAiApi&quot;: {
+          &quot;id&quot;: &quot;y0AJhOYgMZwDjwTx&quot;,
+          &quot;name&quot;: &quot;OpenAi account&quot;
+        }
+      }
+    },
+    {
+      &quot;parameters&quot;: {},
+      &quot;id&quot;: &quot;27f47d20-51ef-4bc6-8fff-895b19b7bf91&quot;,
+      &quot;name&quot;: &quot;Wikipedia&quot;,
+      &quot;type&quot;: &quot;@n8n/n8n-nodes-langchain.toolWikipedia&quot;,
+      &quot;typeVersion&quot;: 1,
+      &quot;position&quot;: [
+        800,
+        860
+      ]
+    },
+    {
+      &quot;parameters&quot;: {},
+      &quot;id&quot;: &quot;ef11b507-48b0-4cb9-b3d5-33178027fd6d&quot;,
+      &quot;name&quot;: &quot;When chat message received&quot;,
+      &quot;type&quot;: &quot;@n8n/n8n-nodes-langchain.manualChatTrigger&quot;,
+      &quot;typeVersion&quot;: 1.1,
+      &quot;position&quot;: [
+        460,
+        540
+      ]
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;name&quot;: &quot;WeatherTool&quot;,
+        &quot;description&quot;: &quot;Use this tool to get the current weather data for a specific city. Input should be the name of the city. &quot;,
+        &quot;workflowId&quot;: &quot;hpSY1janE56lFPIV&quot;
+      },
+      &quot;id&quot;: &quot;8c52d3f1-ec39-42c8-9655-41a95b4d87cd&quot;,
+      &quot;name&quot;: &quot;Call n8n Workflow Tool&quot;,
+      &quot;type&quot;: &quot;@n8n/n8n-nodes-langchain.toolWorkflow&quot;,
+      &quot;typeVersion&quot;: 1.1,
+      &quot;position&quot;: [
+        960,
+        840
+      ]
+    },
+    {
+      &quot;parameters&quot;: {},
+      &quot;id&quot;: &quot;13d43d7c-e0b5-40bf-8d08-6bda538b7ac1&quot;,
+      &quot;name&quot;: &quot;Window Buffer Memory&quot;,
+      &quot;type&quot;: &quot;@n8n/n8n-nodes-langchain.memoryBufferWindow&quot;,
+      &quot;typeVersion&quot;: 1.2,
+      &quot;position&quot;: [
+        620,
+        860
+      ]
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;options&quot;: {}
+      },
+      &quot;id&quot;: &quot;142f3302-7ff3-4205-acd3-953c74737b0a&quot;,
+      &quot;name&quot;: &quot;AI Agent&quot;,
+      &quot;type&quot;: &quot;@n8n/n8n-nodes-langchain.agent&quot;,
+      &quot;typeVersion&quot;: 1.6,
+      &quot;position&quot;: [
+        680,
+        540
+      ]
+    }
+  ],
+  &quot;pinData&quot;: {},
+  &quot;connections&quot;: {
+    &quot;OpenAI Chat Model&quot;: {
+      &quot;ai_languageModel&quot;: [
+        [
+          {
+            &quot;node&quot;: &quot;AI Agent&quot;,
+            &quot;type&quot;: &quot;ai_languageModel&quot;,
+            &quot;index&quot;: 0
+          }
+        ]
+      ]
+    },
+    &quot;Wikipedia&quot;: {
+      &quot;ai_tool&quot;: [
+        [
+          {
+            &quot;node&quot;: &quot;AI Agent&quot;,
+            &quot;type&quot;: &quot;ai_tool&quot;,
+            &quot;index&quot;: 0
+          }
+        ]
+      ]
+    },
+    &quot;When chat message received&quot;: {
+      &quot;main&quot;: [
+        [
+          {
+            &quot;node&quot;: &quot;AI Agent&quot;,
+            &quot;type&quot;: &quot;main&quot;,
+            &quot;index&quot;: 0
+          }
+        ]
+      ]
+    },
+    &quot;Call n8n Workflow Tool&quot;: {
+      &quot;ai_tool&quot;: [
+        [
+          {
+            &quot;node&quot;: &quot;AI Agent&quot;,
+            &quot;type&quot;: &quot;ai_tool&quot;,
+            &quot;index&quot;: 0
+          }
+        ]
+      ]
+    },
+    &quot;Window Buffer Memory&quot;: {
+      &quot;ai_memory&quot;: [
+        [
+          {
+            &quot;node&quot;: &quot;AI Agent&quot;,
+            &quot;type&quot;: &quot;ai_memory&quot;,
+            &quot;index&quot;: 0
+          }
+        ]
+      ]
+    }
+  },
+  &quot;active&quot;: false,
+  &quot;settings&quot;: {
+    &quot;executionOrder&quot;: &quot;v1&quot;
+  },
+  &quot;versionId&quot;: &quot;8d8d1379-66e0-471a-9604-d0209f05b9e6&quot;,
+  &quot;meta&quot;: {
+    &quot;templateCredsSetupCompleted&quot;: true,
+    &quot;instanceId&quot;: &quot;ae56acec072bc16273543d89bb011ed9ab6cf3dacd823d15e41231870330f72a&quot;
+  },
+  &quot;id&quot;: &quot;ek7bBYG0oF0KirFk&quot;,
+  &quot;tags&quot;: []
+}</code></pre></div><h4 class="text-base font-bold text-white mt-5 mb-2">Texto de <code class="px-1 py-0.5 rounded bg-dark-700 text-primary">32-ai-agent-with-a-separate-n8n-workflow-as-a-tool-2.json</code></h4><div class="relative group"><button onclick="navigator.clipboard.writeText(this.nextElementSibling.innerText);this.textContent='Copiado!';setTimeout(()=>this.textContent='Copiar',1500)" class="absolute right-2 top-2 z-10 text-xs px-2 py-1 rounded bg-dark-700 border border-dark-600 text-dark-200 opacity-0 group-hover:opacity-100 transition">Copiar</button><pre class="bg-dark-800 border border-dark-700 rounded-xl p-4 overflow-x-auto text-sm leading-relaxed mb-4"><code>{
+  &quot;name&quot;: &quot;Weather Data Workflow&quot;,
+  &quot;nodes&quot;: [
+    {
+      &quot;parameters&quot;: {
+        &quot;format&quot;: &quot;imperial&quot;,
+        &quot;cityName&quot;: &quot;={{ $json.query }}&quot;
+      },
+      &quot;id&quot;: &quot;597b43e7-adbb-4aba-a81e-67b8b264bc06&quot;,
+      &quot;name&quot;: &quot;OpenWeatherMap&quot;,
+      &quot;type&quot;: &quot;n8n-nodes-base.openWeatherMap&quot;,
+      &quot;typeVersion&quot;: 1,
+      &quot;position&quot;: [
+        920,
+        480
+      ],
+      &quot;credentials&quot;: {
+        &quot;openWeatherMapApi&quot;: {
+          &quot;id&quot;: &quot;BWBUla0sgZY1YSpK&quot;,
+          &quot;name&quot;: &quot;OpenWeatherMap account&quot;
+        }
+      }
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;assignments&quot;: {
+          &quot;assignments&quot;: [
+            {
+              &quot;id&quot;: &quot;539efdcc-6e80-4884-88ed-e8088af58e13&quot;,
+              &quot;name&quot;: &quot;query&quot;,
+              &quot;value&quot;: &quot;={{ $json.query }}&quot;,
+              &quot;type&quot;: &quot;string&quot;
+            }
+          ]
+        },
+        &quot;options&quot;: {}
+      },
+      &quot;id&quot;: &quot;bab88e1e-0a77-4de2-bbf9-0ab81823af2c&quot;,
+      &quot;name&quot;: &quot;Query&quot;,
+      &quot;type&quot;: &quot;n8n-nodes-base.set&quot;,
+      &quot;typeVersion&quot;: 3.4,
+      &quot;position&quot;: [
+        720,
+        480
+      ]
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;assignments&quot;: {
+          &quot;assignments&quot;: [
+            {
+              &quot;id&quot;: &quot;2214fda7-6d94-4ef8-9c1c-9c47c5f9c7e9&quot;,
+              &quot;name&quot;: &quot;response&quot;,
+              &quot;value&quot;: &quot;={{ $json.message.content }}&quot;,
+              &quot;type&quot;: &quot;string&quot;
+            }
+          ]
+        },
+        &quot;options&quot;: {}
+      },
+      &quot;id&quot;: &quot;5aad1762-f462-46e9-8b76-a59f7c92caa8&quot;,
+      &quot;name&quot;: &quot;Response&quot;,
+      &quot;type&quot;: &quot;n8n-nodes-base.set&quot;,
+      &quot;typeVersion&quot;: 3.4,
+      &quot;position&quot;: [
+        1480,
+        480
+      ]
+    },
+    {
+      &quot;parameters&quot;: {},
+      &quot;id&quot;: &quot;8c262314-3113-46bd-941e-9721d0c989ef&quot;,
+      &quot;name&quot;: &quot;Execute Workflow Trigger&quot;,
+      &quot;type&quot;: &quot;n8n-nodes-base.executeWorkflowTrigger&quot;,
+      &quot;typeVersion&quot;: 1,
+      &quot;position&quot;: [
+        480,
+        480
+      ]
+    },
+    {
+      &quot;parameters&quot;: {
+        &quot;modelId&quot;: {
+          &quot;__rl&quot;: true,
+          &quot;value&quot;: &quot;gpt-4o-mini&quot;,
+          &quot;mode&quot;: &quot;list&quot;,
+          &quot;cachedResultName&quot;: &quot;GPT-4O-MINI&quot;
+        },
+        &quot;messages&quot;: {
+          &quot;values&quot;: [
+            {
+              &quot;content&quot;: &quot;=Please convert the input from openweathermap into plain English with a friendly tone. Also, use relevant emojis to make it prettier. make sure you remove the line breaks (for example = \\n\\n) here is the weather data for {{ $json.name }}:\n\n{{ $json.weather[0].description }}\n{{ JSON.stringify($json.main) }}\n\n\n&quot;
+            }
+          ]
+        },
+        &quot;options&quot;: {}
+      },
+      &quot;id&quot;: &quot;dbe09cab-eb5f-4d16-81b2-f35ca62c4180&quot;,
+      &quot;name&quot;: &quot;OpenAI&quot;,
+      &quot;type&quot;: &quot;@n8n/n8n-nodes-langchain.openAi&quot;,
+      &quot;typeVersion&quot;: 1.4,
+      &quot;position&quot;: [
+        1120,
+        480
+      ],
+      &quot;credentials&quot;: {
+        &quot;openAiApi&quot;: {
+          &quot;id&quot;: &quot;y0AJhOYgMZwDjwTx&quot;,
+          &quot;name&quot;: &quot;OpenAi account&quot;
+        }
+      }
+    }
+  ],
+  &quot;pinData&quot;: {},
+  &quot;connections&quot;: {
+    &quot;OpenWeatherMap&quot;: {
+      &quot;main&quot;: [
+        [
+          {
+            &quot;node&quot;: &quot;OpenAI&quot;,
+            &quot;type&quot;: &quot;main&quot;,
+            &quot;index&quot;: 0
+          }
+        ]
+      ]
+    },
+    &quot;Query&quot;: {
+      &quot;main&quot;: [
+        [
+          {
+            &quot;node&quot;: &quot;OpenWeatherMap&quot;,
+            &quot;type&quot;: &quot;main&quot;,
+            &quot;index&quot;: 0
+          }
+        ]
+      ]
+    },
+    &quot;Execute Workflow Trigger&quot;: {
+      &quot;main&quot;: [
+        [
+          {
+            &quot;node&quot;: &quot;Query&quot;,
+            &quot;type&quot;: &quot;main&quot;,
+            &quot;index&quot;: 0
+          }
+        ]
+      ]
+    },
+    &quot;OpenAI&quot;: {
+      &quot;main&quot;: [
+        [
+          {
+            &quot;node&quot;: &quot;Response&quot;,
+            &quot;type&quot;: &quot;main&quot;,
+            &quot;index&quot;: 0
+          }
+        ]
+      ]
+    }
+  },
+  &quot;active&quot;: false,
+  &quot;settings&quot;: {
+    &quot;executionOrder&quot;: &quot;v1&quot;
+  },
+  &quot;versionId&quot;: &quot;0824be63-5344-41d9-abf4-f15c3b825f3d&quot;,
+  &quot;meta&quot;: {
+    &quot;templateCredsSetupCompleted&quot;: true,
+    &quot;instanceId&quot;: &quot;ae56acec072bc16273543d89bb011ed9ab6cf3dacd823d15e41231870330f72a&quot;
+  },
+  &quot;id&quot;: &quot;hpSY1janE56lFPIV&quot;,
+  &quot;tags&quot;: []
+}</code></pre></div></article>
+<div class="flex items-center justify-between mt-10 pt-6 border-t border-dark-700"><a href="modulo-1-2.html" class="text-left px-4 py-3 rounded-xl bg-dark-800 border border-dark-700 hover:border-emerald-400 transition"><div class="text-xs text-dark-400">← Anterior</div><div class="text-sm text-white font-semibold truncate max-w-[180px]">Agente de pesquisa com SerpAPI</div></a><a href="modulo-1-4.html" class="text-right px-4 py-3 rounded-xl bg-dark-800 border border-dark-700 hover:border-emerald-400 transition"><div class="text-xs text-dark-400">Próximo →</div><div class="text-sm text-white font-semibold truncate max-w-[180px]">Agente com banco vetorial Pinecone</div></a></div>
+</main>
+<footer class="border-t border-dark-700 mt-16 py-8 text-center text-sm text-dark-400">
+<p>Material de estudo traduzido para fins educacionais.</p>
+<p class="mt-2"><a href="https://inema.club" class="text-primary hover:underline">INEMA.CLUB</a></p>
+</footer>
+<script>
+document.getElementById('toggleTema').addEventListener('click',()=>{
+const el=document.documentElement;el.classList.toggle('light-mode');
+localStorage.setItem('tema',el.classList.contains('light-mode')?'light':'dark');});
+</script>
+</body></html>

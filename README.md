@@ -1,10 +1,10 @@
-[![arckhe-curso-agentes-n8n — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-agentes-n8n/)
+[![arckhe-curso-agentes-n8n — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-agentes-n8n/guia/)
 
 # arckhe-curso-agentes-n8n — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-curso-agentes-n8n/
+**URL:** https://linnoff88-dev.github.io/arckhe-curso-agentes-n8n/guia/
 
 ## Estrutura
 
@@ -16,7 +16,7 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-agentes-n8n/)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-agentes-n8n/guia/)
 - [Repositório](https://github.com/linnoff88-dev/arckhe-curso-agentes-n8n)
 
 ---

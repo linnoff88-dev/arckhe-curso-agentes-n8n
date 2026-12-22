@@ -1,24 +1,25 @@
-[![arckhe-curso-agentes-n8n — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-agentes-n8n/guia/)
-
 # arckhe-curso-agentes-n8n — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-curso-agentes-n8n](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-agentes-n8n/guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-curso-agentes-n8n/guia/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-curso-agentes-n8n/guia/](https://linnoff88-dev.github.io/arckhe-curso-agentes-n8n/guia/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `trilha1-fundamentos/` | Conteúdo publicado |
-| `trilha2-modelos/` | Conteúdo publicado |
-| `trilha3-multimodal/` | Conteúdo publicado |
+- `guia`
+- `index.html`
+- `trilha1-fundamentos`
+- `trilha2-modelos`
+- `trilha3-multimodal`
 
-## Navegação
+## Na mesma família (N13)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-agentes-n8n/guia/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-curso-agentes-n8n)
+Outros projetos do núcleo **N13** — Educação ARCKHÉ (cursos temáticos avulsos):
+
+- [curso-monetizacao](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
+- [do-prompt-ao-papel](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/guia/)
+- [curso-cinema-ia](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-curso-agentes-n8n](https://github.com/linnoff88-dev/arckhe-curso-agentes-n8n)
+ARCKHÉ AI · [arckhe-curso-agentes-n8n](https://github.com/linnoff88-dev/arckhe-curso-agentes-n8n)
